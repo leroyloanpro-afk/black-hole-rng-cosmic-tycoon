@@ -1,0 +1,32 @@
+# Roblox binaries & lock files
+*.rbxl
+!Place1.rbxl
+*.rbxl.lock
+*.rbxl.bak
+*.bak
+export_*.zip
+
+# Heavy raw assets
+tools/converted_glb/
+tools/audio_mellow/
+
+# Python / build / logs / progress state
+__pycache__/
+*.pyc
+*.tmp
+tools/bh_gen_progress.json
+tools/trellis_server.log
+
+# Sub-projects & scratch directories
+open_sourced_games/
+storage_wars_tycoon/
+scratch/
+
+# Root temporary chunk / sync scripts & reports
+/*.luau
+/*.json
+/*.js
+/*.txt
+/*.pdf
+/make_*.py
+/prepare_*.py
